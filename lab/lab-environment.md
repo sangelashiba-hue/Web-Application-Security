@@ -53,3 +53,18 @@ docker run -d -p 3000:3000 bkimminich/juice-shop
 ## 7. Expected Outcome
 
 A controlled security testing environment ready for vulnerability identification, analysis and remediation.
+## Practical Lab Setup
+
+- **Application:** OWASP Juice Shop
+- **Environment:** Docker Desktop
+- **Platform:** Windows
+- **Local URL:** http://localhost:3000
+- **Container Name:** juice-shop
+- **Port:** 3000
+- **Status:** Successfully Running
+
+## Initial Reconnaissance
+
+The OWASP Juice Shop application was deployed locally using Docker for authorized security testing.
+
+The application interface and security challenge categories were explored.
